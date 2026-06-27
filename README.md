@@ -6,8 +6,8 @@
   <a href="mailto:ashdevasani02@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
-  <a href="https://github.com/ashwithadevasani02">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+ <a href="https://www.linkedin.com/in/ashwitha-devasani-67994b270/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
 </p>
 
@@ -116,6 +116,3 @@ I am a passionate **Computer Science and Technology** student at **JNTU Hyderaba
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashwithadevasani02&layout=compact&theme=radical&hide_border=true" alt="Ashwitha's Top Languages" width="48%">
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghvc/?username=ashwithadevasani02&color=blueviolet&style=flat-square" alt="Visitor Counter">
-</p>
