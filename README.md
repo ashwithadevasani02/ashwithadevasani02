@@ -3,13 +3,10 @@
 ### Computer Science Student | Full-Stack Developer | AI/ML Enthusiast
 
 <p align="left">
-  <a href="https://linkedin.com/in/ashwitha-devasani" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
   <a href="mailto:ashdevasani02@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
-  <a href="https://github.com/AshwithaDevasani">
+  <a href="https://github.com/ashwithadevasani02">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
 </p>
@@ -35,7 +32,7 @@ I am a passionate **Computer Science and Technology** student at **JNTU Hyderaba
   - Integrated **OpenRouter API** for dynamic AI question generation based on PDF resumes.
   - Per-answer scoring (confidence, communication, correctness).
   - Interview history tracking, credit-based access system, and downloadable PDF performance reports.
-- [GitHub Repository](https://github.com/AshwithaDevasani) | [Live Demo](https://github.com/AshwithaDevasani)
+- [GitHub Repository](https://github.com/ashwithadevasani02/aiinterviews) | [Live Demo](https://aiinterviews-client.onrender.com)
 
 #### 👁️ **AI Object Detection System**
 *Real-time object detection under challenging weather conditions.*
@@ -44,7 +41,7 @@ I am a passionate **Computer Science and Technology** student at **JNTU Hyderaba
   - Fine-tuned a **YOLOv11** model on the DAWN dataset using **Albumentations** (rain, fog, snow augmentations).
   - Built a persistent **Python subprocess bridge** in Node.js to stream images via stdin/stdout for low-latency inference.
   - Containerized backend using **Docker** and deployed on Hugging Face Spaces.
-- [GitHub Repository](https://github.com/AshwithaDevasani) | [Live Demo](https://github.com/AshwithaDevasani)
+- [GitHub Repository](https://github.com/ashwithadevasani02/ObjectDetectionUnderAdverseWeatherYOLO) | [Live Demo](https://object-detection-under-adverse-weat.vercel.app/)
 
 #### 🏨 **Full Stack Resort Booking Platform**
 *A complete property management and booking platform.*
@@ -52,7 +49,7 @@ I am a passionate **Computer Science and Technology** student at **JNTU Hyderaba
 - **Key Features:**
   - Implemented secure user authentication and image uploads.
   - Full CRUD operations for hotel management, review & rating systems.
-- [GitHub Repository](https://github.com/AshwithaDevasani) | [Live Demo](https://github.com/AshwithaDevasani)
+- [GitHub Repository](https://github.com/ashwithadevasani02/travelpaglu) | [Live Demo](https://travelpaglu-server.onrender.com/listings)
 
 ---
 
@@ -115,10 +112,10 @@ I am a passionate **Computer Science and Technology** student at **JNTU Hyderaba
 ### 📊 GitHub Analytics
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=AshwithaDevasani&show_icons=true&theme=radical&hide_border=true" alt="Ashwitha's GitHub Stats" width="48%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshwithaDevasani&layout=compact&theme=radical&hide_border=true" alt="Ashwitha's Top Languages" width="48%">
+  <img src="https://github-readme-stats.vercel.app/api?username=ashwithadevasani02&show_icons=true&theme=radical&hide_border=true" alt="Ashwitha's GitHub Stats" width="48%">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashwithadevasani02&layout=compact&theme=radical&hide_border=true" alt="Ashwitha's Top Languages" width="48%">
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghvc/?username=AshwithaDevasani&color=blueviolet&style=flat-square" alt="Visitor Counter">
+  <img src="https://komarev.com/ghvc/?username=ashwithadevasani02&color=blueviolet&style=flat-square" alt="Visitor Counter">
 </p>
